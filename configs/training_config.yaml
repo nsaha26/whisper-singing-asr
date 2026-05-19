@@ -1,0 +1,15 @@
+model_name: openai/whisper-small
+chunk_sec: 15
+sample_rate: 16000
+
+lora:
+  r: 8
+  alpha: 16
+  dropout: 0.05
+  target_modules: [q_proj, v_proj, k_proj, out_proj]
+  
+training:
+  epochs: 15
+  batch_size: 4
+  learning_rate: 1e-4
+  warmup_steps: 50

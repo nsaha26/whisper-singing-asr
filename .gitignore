@@ -1,0 +1,8 @@
+venv/
+whisper-lora-singing-v2/
+whisper-lora-singing-final/
+__pycache__/
+*.pyc
+*.npy
+chunks/
+.env

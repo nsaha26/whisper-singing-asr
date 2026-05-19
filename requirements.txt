@@ -1,0 +1,15 @@
+torch
+torchaudio
+transformers
+datasets==2.18.0
+peft
+jiwer
+soundfile
+ffmpeg-python
+gradio==4.44.0
+numpy
+evaluate
+accelerate
+librosa
+ipywidgets
+numpy
