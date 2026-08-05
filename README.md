@@ -39,10 +39,10 @@ whisper-singing-asr/
 ├── .gitignore
 │
 ├── notebooks/
-│   └── full_pipeline.ipynb     # complete pipeline: data → train → eval → demo
+│   └── full_pipeline.ipynb   
 │
 ├── configs/
-│   └── training_config.yaml    # all hyperparameters
+│   └── training_config.yaml   
 │
 ├── data/
 │   └── prepare_dataset.py
